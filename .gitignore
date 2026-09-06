@@ -6,3 +6,11 @@ debug
 foo.*
 *.log
 data
+
+# Generated caches and local temporary files
+__pycache__/
+*.py[cod]
+*.swp
+*.swo
+*~
+.DS_Store
